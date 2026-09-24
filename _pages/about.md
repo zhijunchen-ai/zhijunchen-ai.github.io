@@ -55,7 +55,7 @@ Looking ahead, I will stay open-minded and aim to embark on research that is mor
       <strong>[2026-05]</strong> Our survey "A Survey on LLM Ensemble" (100+ citations and 200+ GitHub stars) accepted by IJCAI Survey 2026. <a href="https://arxiv.org/abs/2502.18036">Paper</a>, <a href="https://junchenzhi.github.io/LLM-Ensemble/">Project</a>, <a href="https://github.com/junchenzhi/Awesome-LLM-Ensemble">Github</a>.
     </li>
    <li style="margin-bottom: 4px;">
-      <strong>[2026-02-05]</strong> Three papers accepted by ICML 2026, ICDE 2026, and ACL Findings 2026.
+      <strong>[2026-02-09]</strong> Five papers accepted by IJCAI Survey 2026, NeurIPS 2026,  ICML 2026, ICDE 2026, and ACL Findings 2026.
     </li>
    <li style="margin-bottom: 4px;">
       <strong>[2026-02]</strong> Our RAG benchmark called "XRAG" got 9k+ downloads and 200+ GitHub stars. <a href="https://arxiv.org/abs/2412.15529">Paper</a>, <a href="https://github.com/DocAILab/XRAG">Github</a>, <a href="https://pypi.org/project/examinationrag/">Package</a>,  <a href="https://mp.weixin.qq.com/s/GtruKuxDq7O819Fxua1mBw">Blog</a>.
