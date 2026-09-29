@@ -33,25 +33,6 @@
 }
 
 
-
-@inproceedings{lu2026contextual,
-  title={Contextual Rollout Bandits for Reinforcement Learning with Verifiable Rewards},
-  author={Lu, Xiaodong and Wang, Xiaohan and Chai, Jiajun and Yin, Guojun and Lin, Wei and Chen, Zhijun and Luo, Yu and Zhuang, Fuzhen and Ban, Yikun and Wang, Deqing},
-  booktitle={ICML},
-  year={2026},
-  selected={true},
-  abbr={ICML 2026},
-  bibtex_show={true},
-  selected={true},
-  pdf={https://arxiv.org/abs/2602.08499},
-  abstract={Reinforcement Learning with Verifiable Rewards (RLVR) is an effective paradigm for improving the reasoning capabilities of large language models. However, existing RLVR methods utilize rollouts in an indiscriminate and short-horizon manner: responses of heterogeneous quality within each prompt are treated uniformly, and historical rollouts are discarded after a single use. This leads to noisy supervision, poor sample efficiency, and suboptimal policy updates. We address these issues by formulating rollout scheduling in RLVR as a contextual bandit problem and proposing a unified neural scheduling framework that adaptively selects high-value rollouts throughout training. Each rollout is treated as an arm whose reward is defined by the induced performance gain between consecutive optimization steps. The resulting scheduler supports both noise-aware intra-group selection and adaptive global reuse of historical rollouts within a single principled framework. We provide theoretical justification by deriving sublinear regret bounds and showing that enlarging the rollout buffer improves the achievable performance upper bound. Experiments on six mathematical reasoning benchmarks demonstrate consistent gains in performance and training efficiency across multiple RLVR optimization methods.},
-}
-
-
-
-
-
-
 @article{chen2025scoring,
   abbr={arXiv 2025},
   title={Scoring, Reasoning, and Selecting the Best! Ensembling Large Language Models via a Peer-Review Process},
@@ -66,6 +47,28 @@
   website={https://zeyuji.github.io/LLM-PeerReview/},
   abstract={We propose LLM-PeerReview, an unsupervised LLM Ensemble method that selects the most ideal response from multiple LLM-generated candidates for each query, harnessing the collective wisdom of multiple models with diverse strengths. LLM-PeerReview is built on a novel, peer-review-inspired framework that offers a clear and interpretable mechanism, while remaining fully unsupervised for flexible adaptability and generalization. Specifically, it operates in three stages: For scoring, we use the emerging LLM-as-a-Judge technique to evaluate each response by reusing multiple LLMs at hand; For reasoning, we can apply a principled graphical model-based truth inference algorithm or a straightforward averaging strategy to aggregate multiple scores to produce a final score for each response; Finally, the highest-scoring response is selected as the best ensemble output. LLM-PeerReview is conceptually simple and empirically powerful. The two variants of the proposed approach obtain strong results across four datasets, including outperforming the recent advanced model Smoothie-Global by 6.9% and 7.3% points, respectively.}
 }
+
+
+
+
+
+
+@inproceedings{lu2026contextual,
+  title={Contextual Rollout Bandits for Reinforcement Learning with Verifiable Rewards},
+  author={Lu, Xiaodong and Wang, Xiaohan and Chai, Jiajun and Yin, Guojun and Lin, Wei and Chen, Zhijun and Luo, Yu and Zhuang, Fuzhen and Ban, Yikun and Wang, Deqing},
+  booktitle={ICML},
+  year={2026},
+  selected={true},
+  abbr={ICML 2026},
+  bibtex_show={true},
+  selected={true},
+  pdf={https://arxiv.org/abs/2602.08499},
+  code={https://github.com/lxd99/CBS_public},
+  abstract={Reinforcement Learning with Verifiable Rewards (RLVR) is an effective paradigm for improving the reasoning capabilities of large language models. However, existing RLVR methods utilize rollouts in an indiscriminate and short-horizon manner: responses of heterogeneous quality within each prompt are treated uniformly, and historical rollouts are discarded after a single use. This leads to noisy supervision, poor sample efficiency, and suboptimal policy updates. We address these issues by formulating rollout scheduling in RLVR as a contextual bandit problem and proposing a unified neural scheduling framework that adaptively selects high-value rollouts throughout training. Each rollout is treated as an arm whose reward is defined by the induced performance gain between consecutive optimization steps. The resulting scheduler supports both noise-aware intra-group selection and adaptive global reuse of historical rollouts within a single principled framework. We provide theoretical justification by deriving sublinear regret bounds and showing that enlarging the rollout buffer improves the achievable performance upper bound. Experiments on six mathematical reasoning benchmarks demonstrate consistent gains in performance and training efficiency across multiple RLVR optimization methods.},
+}
+
+
+
 
 
 
