@@ -3,16 +3,6 @@
 
 
 
-@inproceedings{li2027lost,
-  title={LOST: Localized Object-Level Semantic-Field Tampering in Open-Vocabulary 3DGS},
-  author={Li, Bing and Ma, Yansen and Wang, Ruikui and Chen, Zhijun and Ding, Yuwei and Du, Sean and Zhang, Jinjin},
-  booktitle={AAAI},
-  year={2027},
-  selected={true},
-  abbr={AAAI 2027},
-  bibtex_show={true},
-}
-
 @inproceedings{chen2025harnessing,
   title={Harnessing Multiple Large Language Models: A Survey on LLM Ensemble},
   author={Chen, Zhijun and and Lu, Xiaodong and Li, Jingzheng and Chen, Pengpeng and Li, Zhuoran and Sun, Kai and Luo, Yuankai and Mao, Qianren and Li, Ming and Xiao, Likang and Yang, Dingqi and Huang, Xiao and Ban, Yikun  and Sun, Hailong and Yu, Philip S},
@@ -60,6 +50,17 @@
 }
 
 
+
+@inproceedings{li2027lost,
+  title={LOST: Localized Object-Level Semantic-Field Tampering in Open-Vocabulary 3DGS},
+  author={Li, Bing and Ma, Yansen and Wang, Ruikui and Chen, Zhijun and Ding, Yuwei and Du, Sean and Zhang, Jinjin},
+  booktitle={AAAI},
+  year={2027},
+  selected={true},
+  abbr={AAAI 2027},
+  bibtex_show={true},
+  abstract={Open-vocabulary 3D Gaussian Splatting (3DGS) augments reconstructed scenes with persistent language features for retrieval, segmentation, and object interaction. Once released as reusable assets, these models may be queried directly without rechecking the images from which their semantic fields were constructed. This creates an asset-level attack surface: an adversary with write access can alter the semantic identity of a selected object while preserving the scene geometry and all non-target content. We introduce LOST (Localized Object-Level Semantic-Field Tampering), which restricts optimization to the target object’s language-bearing features. For coupled representations, LOST uses twin rendering to construct pixel-aligned clean and adversarial object pairs for semantic, segmentation, and fidelity supervision, while hard-view scheduling focuses optimization on resistant viewpoints. We primarily evaluate LOST on ObjectGS, where semantic anchor features also affect appearance and fidelity must therefore be explicitly constrained. On the 11 3DOVS objects, LOST reaches a 98.2\% Top-1 attack success rate on the source CLIP model and 96.7–97.9\% on three unseen CLIP backbones without re-optimization; on the 20 LERF-Mask objects, it drives source-label match from 32.9–44.9\% down to 0.6–1.1\%. The same poisoned assets nearly eliminate single-object retrieval and reduce same-scene object selection; on 3DOVS they also degrade SAM-based prompted segmentation when grouping depends on appearance, while rendered fidelity stays high and measured non-target feature displacement is zero. As a controlled decoupled verification, we further evaluate LangSplat, where target localization drops by 0.12–0.49, non-target change remains at most 0.035, and clean and poisoned RGB renders are pixel-identical.},
+}
 
 @inproceedings{luo2026card,
   title={From Solver Trajectories to Teaching Trajectories: Cognition-Aligned Reasoning Distillation},
