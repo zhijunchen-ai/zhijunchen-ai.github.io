@@ -3,6 +3,42 @@
 
 
 
+@inproceedings{liu2027stochastic,
+  title={Stochastic Teacher Intervention for Agentic On-Policy Distillation},
+  author={Liu, Junnan and Luo, Linhao and Chen, Zhijun and Mao, Qianren and Vu, Thuy-Trang and Haffari, Gholamreza},
+  booktitle={ICLR},
+  year={2027},
+  selected={true},
+  abbr={ICLR 2027},
+  bibtex_show={true},
+  pdf={https://arxiv.org/abs/2610.10878},
+  abstract={On-policy distillation (OPD) efficiently transfers capabilities from a stronger teacher to a student language model through dense token-level supervision on student-generated rollouts and has shown promise on complex tasks such as mathematical reasoning. However, in multi-turn agentic tasks, student decisions shape subsequent observations, causing early errors to accumulate across turns. The resulting trajectories can drift away from the teacher's rollout distribution, making the teacher's token-level supervision less reliable or even counterproductive for OPD training. To address this issue, we introduce STI-OPD, a stochastic teacher intervention framework for multi-turn agentic OPD. During multi-turn interaction, STI-OPD uses teacher intervention guided by teacher--student policy discrepancy to replace the student's proposed action with a teacher-generated one to maximize the acquisition of reliable supervision. We further develop a stochastic intervention strategy, addressing the limitations of previous threshold-based or fixed-schedule approaches, that estimates policy discrepancy using KL divergence and maps it to an intervention probability. By sampling whether to intervene from this probability, STI-OPD adaptively balances teacher control with student exploration. To learn from the resulting mixed-policy trajectories, we introduce an Importance-Weighted Reverse KL objective that corrects the token sampling mismatch between teacher-generated responses and the student policy to preserve the original OPD objective. Across tool-integrated reasoning and long-horizon interaction, STI-OPD outperforms the strongest prior OPD baseline on every evaluated benchmark and student size. Ablations further show that both discrepancy-guided intervention and importance weighting contribute to these gains.},
+}
+
+@inproceedings{zhang2027learning,
+  title={Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning},
+  author={Zhang, Qili and Mao, Qianren and Cai, Hanze and Zhao, Kaiming and He, Yuening and Lei, Xihan and Luo, Yashuo and Hao, Hanwen and Gu, Yutong and Xiao, Likang and Chen, Zhijun and Jiang, Weifeng and Zhou, Haoyi and Li, Jianxin},
+  booktitle={ICLR},
+  year={2027},
+  selected={true},
+  abbr={ICLR 2027},
+  bibtex_show={true},
+  pdf={https://arxiv.org/abs/2609.37203},
+  abstract={Large language models (LLMs) are increasingly deployed for natural-language logical reasoning, where the final answer is easy to check but the proof behind it is not. In natural-language logical reasoning, intermediate conclusion should follow from its premises, and the resulting derivation should support the final answer. Existing methods lack machine-checkable verification of intermediate conclusions and answer-supporting proof dependencies, so they may assign credit to invalid or answer-irrelevant steps. We propose Proof-R1, a RL framework from formal verification that trains LLMs to construct verifiable proofs for natural-language logical reasoning. Proof-R1 admits a generated conclusion into the verified proof state only when the corresponding reasoning action satisfies proof obligations through UNSAT-based machine-checkable formal verification. Proof-R1 also recovers the answer-supporting dependency closure to trace the proof structure of the final answer and align outcome credit with the proof dependencies. Experiments demonstrate that Proof-R1 improves answer accuracy across three logical reasoning benchmarks and four backbone models, and outperforms training-free agents and training-based methods in terms of reasoning-process verifiability.},
+}
+
+@inproceedings{li2027sidrag,
+  title={SIDRAG: Adaptive Defense against RAG Poisoning via Set-Level Influence Detection},
+  author={Li, Xinqi and Bao, Liming and Li, Bing and Li, Ze and Chen, Zhijun and Qu, Bohao and Guo, Qing and Sun, Tao},
+  booktitle={ICLR},
+  year={2027},
+  selected={true},
+  abbr={ICLR 2027},
+  bibtex_show={true},
+  pdf={https://openreview.net/pdf?id=qmCQBslNPg},
+  abstract={Retrieval-augmented generation (RAG) systems are highly vulnerable to poisoning attacks, and existing defenses struggle to maintain robustness across varying attack scales. We observe that successful attacks typically rely on malicious documents exerting either an overwhelmingly strong individual influence on the large language model's (LLM) predictions, or a consistent and strong aggregated influence when acting jointly. Motivated by this, we propose SIDRAG, a defense framework that adaptively mitigates poisoning attacks across different scales by analyzing document influence patterns. Specifically, SIDRAG decomposes the LLM's attention output into document-level influence vectors and constructs an attributed signed graph to capture their strengths and pairwise directional relationships. It then identifies Jointly Consistent Subsets (JCSs) within the graph, grouping documents with aligned influence patterns. This set-level modeling unifies the coordinated impact of multiple documents into a single detection unit, so that the defense does not require prior knowledge of the number of malicious documents. Finally, SIDRAG flags anomalous subsets based on their influence strength and consistency, filtering out malicious documents prior to answer generation. Extensive experiments demonstrate that SIDRAG achieves a 98.7\% average exact identification rate for malicious document sets. Across five LLMs and three benchmarks, it achieves the highest average robust accuracy (RACC) and the lowest average attack success rate (ASR) among existing defenses, while incurring the lowest inference latency among defenses on every evaluated model.},
+}
+
 @inproceedings{chen2025harnessing,
   title={Harnessing Multiple Large Language Models: A Survey on LLM Ensemble},
   author={Chen, Zhijun and and Lu, Xiaodong and Li, Jingzheng and Chen, Pengpeng and Li, Zhuoran and Sun, Kai and Luo, Yuankai and Mao, Qianren and Li, Ming and Xiao, Likang and Yang, Dingqi and Huang, Xiao and Ban, Yikun  and Sun, Hailong and Yu, Philip S},
@@ -50,42 +86,6 @@
 }
 
 
-
-@inproceedings{liu2027stochastic,
-  title={Stochastic Teacher Intervention for Agentic On-Policy Distillation},
-  author={Liu, Junnan and Luo, Linhao and Chen, Zhijun and Mao, Qianren and Vu, Thuy-Trang and Haffari, Gholamreza},
-  booktitle={ICLR},
-  year={2027},
-  selected={true},
-  abbr={ICLR 2027},
-  bibtex_show={true},
-  pdf={https://arxiv.org/abs/2610.10878},
-  abstract={On-policy distillation (OPD) efficiently transfers capabilities from a stronger teacher to a student language model through dense token-level supervision on student-generated rollouts and has shown promise on complex tasks such as mathematical reasoning. However, in multi-turn agentic tasks, student decisions shape subsequent observations, causing early errors to accumulate across turns. The resulting trajectories can drift away from the teacher's rollout distribution, making the teacher's token-level supervision less reliable or even counterproductive for OPD training. To address this issue, we introduce STI-OPD, a stochastic teacher intervention framework for multi-turn agentic OPD. During multi-turn interaction, STI-OPD uses teacher intervention guided by teacher--student policy discrepancy to replace the student's proposed action with a teacher-generated one to maximize the acquisition of reliable supervision. We further develop a stochastic intervention strategy, addressing the limitations of previous threshold-based or fixed-schedule approaches, that estimates policy discrepancy using KL divergence and maps it to an intervention probability. By sampling whether to intervene from this probability, STI-OPD adaptively balances teacher control with student exploration. To learn from the resulting mixed-policy trajectories, we introduce an Importance-Weighted Reverse KL objective that corrects the token sampling mismatch between teacher-generated responses and the student policy to preserve the original OPD objective. Across tool-integrated reasoning and long-horizon interaction, STI-OPD outperforms the strongest prior OPD baseline on every evaluated benchmark and student size. Ablations further show that both discrepancy-guided intervention and importance weighting contribute to these gains.},
-}
-
-@inproceedings{zhang2027learning,
-  title={Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning},
-  author={Zhang, Qili and Mao, Qianren and Cai, Hanze and Zhao, Kaiming and He, Yuening and Lei, Xihan and Luo, Yashuo and Hao, Hanwen and Gu, Yutong and Xiao, Likang and Chen, Zhijun and Jiang, Weifeng and Zhou, Haoyi and Li, Jianxin},
-  booktitle={ICLR},
-  year={2027},
-  selected={true},
-  abbr={ICLR 2027},
-  bibtex_show={true},
-  pdf={https://arxiv.org/abs/2609.37203},
-  abstract={Large language models (LLMs) are increasingly deployed for natural-language logical reasoning, where the final answer is easy to check but the proof behind it is not. In natural-language logical reasoning, intermediate conclusion should follow from its premises, and the resulting derivation should support the final answer. Existing methods lack machine-checkable verification of intermediate conclusions and answer-supporting proof dependencies, so they may assign credit to invalid or answer-irrelevant steps. We propose Proof-R1, a RL framework from formal verification that trains LLMs to construct verifiable proofs for natural-language logical reasoning. Proof-R1 admits a generated conclusion into the verified proof state only when the corresponding reasoning action satisfies proof obligations through UNSAT-based machine-checkable formal verification. Proof-R1 also recovers the answer-supporting dependency closure to trace the proof structure of the final answer and align outcome credit with the proof dependencies. Experiments demonstrate that Proof-R1 improves answer accuracy across three logical reasoning benchmarks and four backbone models, and outperforms training-free agents and training-based methods in terms of reasoning-process verifiability.},
-}
-
-@inproceedings{li2027sidrag,
-  title={SIDRAG: Adaptive Defense against RAG Poisoning via Set-Level Influence Detection},
-  author={Li, Xinqi and Bao, Liming and Li, Bing and Li, Ze and Chen, Zhijun and Qu, Bohao and Guo, Qing and Sun, Tao},
-  booktitle={ICLR},
-  year={2027},
-  selected={true},
-  abbr={ICLR 2027},
-  bibtex_show={true},
-  pdf={https://openreview.net/pdf?id=qmCQBslNPg},
-  abstract={Retrieval-augmented generation (RAG) systems are highly vulnerable to poisoning attacks, and existing defenses struggle to maintain robustness across varying attack scales. We observe that successful attacks typically rely on malicious documents exerting either an overwhelmingly strong individual influence on the large language model's (LLM) predictions, or a consistent and strong aggregated influence when acting jointly. Motivated by this, we propose SIDRAG, a defense framework that adaptively mitigates poisoning attacks across different scales by analyzing document influence patterns. Specifically, SIDRAG decomposes the LLM's attention output into document-level influence vectors and constructs an attributed signed graph to capture their strengths and pairwise directional relationships. It then identifies Jointly Consistent Subsets (JCSs) within the graph, grouping documents with aligned influence patterns. This set-level modeling unifies the coordinated impact of multiple documents into a single detection unit, so that the defense does not require prior knowledge of the number of malicious documents. Finally, SIDRAG flags anomalous subsets based on their influence strength and consistency, filtering out malicious documents prior to answer generation. Extensive experiments demonstrate that SIDRAG achieves a 98.7\% average exact identification rate for malicious document sets. Across five LLMs and three benchmarks, it achieves the highest average robust accuracy (RACC) and the lowest average attack success rate (ASR) among existing defenses, while incurring the lowest inference latency among defenses on every evaluated model.},
-}
 
 @inproceedings{li2027lost,
   title={LOST: Localized Object-Level Semantic-Field Tampering in Open-Vocabulary 3DGS},
