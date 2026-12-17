@@ -39,6 +39,17 @@
   abstract={Retrieval-augmented generation (RAG) systems are highly vulnerable to poisoning attacks, and existing defenses struggle to maintain robustness across varying attack scales. We observe that successful attacks typically rely on malicious documents exerting either an overwhelmingly strong individual influence on the large language model's (LLM) predictions, or a consistent and strong aggregated influence when acting jointly. Motivated by this, we propose SIDRAG, a defense framework that adaptively mitigates poisoning attacks across different scales by analyzing document influence patterns. Specifically, SIDRAG decomposes the LLM's attention output into document-level influence vectors and constructs an attributed signed graph to capture their strengths and pairwise directional relationships. It then identifies Jointly Consistent Subsets (JCSs) within the graph, grouping documents with aligned influence patterns. This set-level modeling unifies the coordinated impact of multiple documents into a single detection unit, so that the defense does not require prior knowledge of the number of malicious documents. Finally, SIDRAG flags anomalous subsets based on their influence strength and consistency, filtering out malicious documents prior to answer generation. Extensive experiments demonstrate that SIDRAG achieves a 98.7\% average exact identification rate for malicious document sets. Across five LLMs and three benchmarks, it achieves the highest average robust accuracy (RACC) and the lowest average attack success rate (ASR) among existing defenses, while incurring the lowest inference latency among defenses on every evaluated model.},
 }
 
+@inproceedings{li2027lost,
+  title={LOST: Localized Object-Level Semantic-Field Tampering in Open-Vocabulary 3DGS},
+  author={Li, Bing and Ma, Yansen and Wang, Ruikui and Chen, Zhijun and Ding, Yuwei and Du, Sean and Zhang, Jinjin},
+  booktitle={AAAI},
+  year={2027},
+  selected={true},
+  abbr={AAAI 2027},
+  bibtex_show={true},
+  abstract={Open-vocabulary 3D Gaussian Splatting (3DGS) augments reconstructed scenes with persistent language features for retrieval, segmentation, and object interaction. Once released as reusable assets, these models may be queried directly without rechecking the images from which their semantic fields were constructed. This creates an asset-level attack surface: an adversary with write access can alter the semantic identity of a selected object while preserving the scene geometry and all non-target content. We introduce LOST (Localized Object-Level Semantic-Field Tampering), which restricts optimization to the target object’s language-bearing features. For coupled representations, LOST uses twin rendering to construct pixel-aligned clean and adversarial object pairs for semantic, segmentation, and fidelity supervision, while hard-view scheduling focuses optimization on resistant viewpoints. We primarily evaluate LOST on ObjectGS, where semantic anchor features also affect appearance and fidelity must therefore be explicitly constrained. On the 11 3DOVS objects, LOST reaches a 98.2\% Top-1 attack success rate on the source CLIP model and 96.7–97.9\% on three unseen CLIP backbones without re-optimization; on the 20 LERF-Mask objects, it drives source-label match from 32.9–44.9\% down to 0.6–1.1\%. The same poisoned assets nearly eliminate single-object retrieval and reduce same-scene object selection; on 3DOVS they also degrade SAM-based prompted segmentation when grouping depends on appearance, while rendered fidelity stays high and measured non-target feature displacement is zero. As a controlled decoupled verification, we further evaluate LangSplat, where target localization drops by 0.12–0.49, non-target change remains at most 0.035, and clean and poisoned RGB renders are pixel-identical.},
+}
+
 @inproceedings{chen2025harnessing,
   title={Harnessing Multiple Large Language Models: A Survey on LLM Ensemble},
   author={Chen, Zhijun and and Lu, Xiaodong and Li, Jingzheng and Chen, Pengpeng and Li, Zhuoran and Sun, Kai and Luo, Yuankai and Mao, Qianren and Li, Ming and Xiao, Likang and Yang, Dingqi and Huang, Xiao and Ban, Yikun  and Sun, Hailong and Yu, Philip S},
@@ -86,17 +97,6 @@
 }
 
 
-
-@inproceedings{li2027lost,
-  title={LOST: Localized Object-Level Semantic-Field Tampering in Open-Vocabulary 3DGS},
-  author={Li, Bing and Ma, Yansen and Wang, Ruikui and Chen, Zhijun and Ding, Yuwei and Du, Sean and Zhang, Jinjin},
-  booktitle={AAAI},
-  year={2027},
-  selected={true},
-  abbr={AAAI 2027},
-  bibtex_show={true},
-  abstract={Open-vocabulary 3D Gaussian Splatting (3DGS) augments reconstructed scenes with persistent language features for retrieval, segmentation, and object interaction. Once released as reusable assets, these models may be queried directly without rechecking the images from which their semantic fields were constructed. This creates an asset-level attack surface: an adversary with write access can alter the semantic identity of a selected object while preserving the scene geometry and all non-target content. We introduce LOST (Localized Object-Level Semantic-Field Tampering), which restricts optimization to the target object’s language-bearing features. For coupled representations, LOST uses twin rendering to construct pixel-aligned clean and adversarial object pairs for semantic, segmentation, and fidelity supervision, while hard-view scheduling focuses optimization on resistant viewpoints. We primarily evaluate LOST on ObjectGS, where semantic anchor features also affect appearance and fidelity must therefore be explicitly constrained. On the 11 3DOVS objects, LOST reaches a 98.2\% Top-1 attack success rate on the source CLIP model and 96.7–97.9\% on three unseen CLIP backbones without re-optimization; on the 20 LERF-Mask objects, it drives source-label match from 32.9–44.9\% down to 0.6–1.1\%. The same poisoned assets nearly eliminate single-object retrieval and reduce same-scene object selection; on 3DOVS they also degrade SAM-based prompted segmentation when grouping depends on appearance, while rendered fidelity stays high and measured non-target feature displacement is zero. As a controlled decoupled verification, we further evaluate LangSplat, where target localization drops by 0.12–0.49, non-target change remains at most 0.035, and clean and poisoned RGB renders are pixel-identical.},
-}
 
 @inproceedings{luo2026card,
   title={From Solver Trajectories to Teaching Trajectories: Cognition-Aligned Reasoning Distillation},
