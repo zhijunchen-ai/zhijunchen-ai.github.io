@@ -44,7 +44,10 @@ I have also had the privilege of learning from and working closely with Prof. [J
 **Research.** 1) **Agent Self-Evolution**; 2) **Ensemble Learning for LLMs/Agents**  ([IJCAI Survey 2026](https://arxiv.org/abs/2502.18036)).
 
 
-<strong>Collaboration.</strong> 1) If you are interested in my research, please feel free to email me; 2) <span style="color: red; font-weight: bold;">Currently seeking 1-2 early-stage students</span>. Content: coding, paper discussion, or leading research for ongoing papers. Preference: PhD, master's, or undergraduate students (especially from Beihang University or PolyU); reliable, hard-working, interested in long-term collaboration. 
+<strong>Collaboration.</strong> If you are interested in my research, please feel free to email me.
+
+
+<span style="color: red; font-weight: bold;">Currently seeking students to work with me.</span> Preference: PhD, master's, or undergraduate students (especially from Beihang University or PolyU); reliable, hard-working, and interested in long-term collaboration. Please feel free to email zhijun.chen@polyu.edu.hk.
 
 
 <div style="margin-top: 1px; margin-bottom: 20px;">
