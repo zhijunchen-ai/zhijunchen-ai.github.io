@@ -793,7 +793,21 @@ footer.sticky-bottom {
         }
       }
 
+      .periodical-links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        column-gap: 0.3rem;
+        row-gap: 0.25rem;
+        margin-top: 0.15rem;
+      }
+
       .links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.25rem 0.35rem;
+
         a.btn {
           color: var(--global-text-color);
           border: 1px solid var(--global-text-color);
@@ -801,7 +815,7 @@ footer.sticky-bottom {
           padding-right: 1rem;
           padding-top: 0.25rem;
           padding-bottom: 0.25rem;
-          margin-left: 0;
+          margin: 0;
 
           &:hover {
             color: var(--global-theme-color);

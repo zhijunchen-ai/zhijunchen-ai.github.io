@@ -178,15 +178,22 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
-    <div class="periodical">
-      {{ periodical | strip }}
-    </div>
-    <div class="periodical">
-      {{ entry.note | strip }}
-    </div>
+    <div class="periodical-links">
+      {% assign periodical_text = periodical | strip %}
+      {% if periodical_text != "" %}
+        <div class="periodical">
+          {{ periodical_text }}
+        </div>
+      {% endif %}
+      {% assign note_text = entry.note | strip %}
+      {% if note_text != "" %}
+        <div class="periodical">
+          {{ note_text }}
+        </div>
+      {% endif %}
 
-    <!-- Links/Buttons -->
-    <div class="links">
+      <!-- Links/Buttons -->
+      <div class="links">
       {% if entry.award %}
         <a class="award btn btn-sm z-depth-0" role="button">
           {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
@@ -253,6 +260,7 @@
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
+      </div>
     </div>
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
