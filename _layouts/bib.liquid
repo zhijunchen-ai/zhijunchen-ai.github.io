@@ -243,9 +243,6 @@
       {% if entry.code %}
         <a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>
       {% endif %}
-      {% if entry.huggingface %}
-        <a href="{{ entry.huggingface }}" class="btn btn-sm z-depth-0" role="button"><span style="line-height: 1;">🤗</span> HF</a>
-      {% endif %}
       {% if entry.model %}
         <a href="{{ entry.model }}" class="btn btn-sm z-depth-0" role="button">Model</a>
       {% endif %}
@@ -265,6 +262,9 @@
       {% endif %}
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
+      {% endif %}
+      {% if entry.huggingface %}
+        <a href="{{ entry.huggingface }}" class="btn btn-sm z-depth-0" role="button"><span style="line-height: 1;">🤗</span> HF</a>
       {% endif %}
       </div>
     </div>
